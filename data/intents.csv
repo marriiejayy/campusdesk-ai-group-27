@@ -1,0 +1,121 @@
+text,intent,family_id,split,language
+When do applications open for the bursary?,deadlines,DL01,train,en
+What date can I start submitting my bursary application?,deadlines,DL01,train,en
+When dem go open application for bursary?,deadlines,DL01,train,pcm
+Which day I fit start to submit my bursary application?,deadlines,DL01,train,pcm
+What time does the application portal close on the last day?,deadlines,DL02,train,en
+At what hour is the cut-off on closing day?,deadlines,DL02,train,en
+Wetin be the time wey portal go close for the last day?,deadlines,DL02,train,pcm
+Which hour be the cut-off for closing day?,deadlines,DL02,train,pcm
+What is the last day to submit my application?,deadlines,DL03,val,en
+By what date must my application be in?,deadlines,DL03,val,en
+Which day be the last day to submit my application?,deadlines,DL03,val,pcm
+By which date my application suppose don enter?,deadlines,DL03,val,pcm
+Has the closing date been changed?,deadlines,DL04,train,en
+Dem don change the closing date abi?,deadlines,DL04,train,pcm
+Does the portal shut by itself at the deadline?,deadlines,DL05,train,en
+The portal dey close by itself when deadline reach?,deadlines,DL05,train,pcm
+Are late submissions accepted?,deadlines,DL06,train,en
+Dem dey accept late submission?,deadlines,DL06,train,pcm
+Is the closing date in the first notice still valid?,deadlines,DL07,train,en
+The closing date for the first notice still dey valid?,deadlines,DL07,train,pcm
+What is the application window for the 2025/2026 bursary?,deadlines,DL08,train,en
+Wetin be the application period for the 2025/2026 bursary?,deadlines,DL08,train,pcm
+Which notice gives the new deadline?,deadlines,DL09,train,en
+Which notice talk the new deadline?,deadlines,DL09,train,pcm
+Can I still apply this weekend or has it closed?,deadlines,DL10,test,en
+I fit still apply this weekend or e don close?,deadlines,DL10,test,pcm
+How much time is left before the portal shuts?,deadlines,DL11,test,en
+How much time remain before portal go shut?,deadlines,DL11,test,pcm
+On what date does the bursary application period end?,deadlines,DL12,test,en
+Which date the bursary application period go end?,deadlines,DL12,test,pcm
+Who is allowed to apply for the bursary?,eligibility,EL01,train,en
+Which students qualify to apply?,eligibility,EL01,train,en
+Who fit apply for the bursary?,eligibility,EL01,train,pcm
+Which students dey qualify to apply?,eligibility,EL01,train,pcm
+What is the minimum CGPA needed?,eligibility,EL02,train,en
+How high must my CGPA be to qualify?,eligibility,EL02,train,en
+Wetin be the minimum CGPA wey dem need?,eligibility,EL02,train,pcm
+How high my CGPA suppose be before I qualify?,eligibility,EL02,train,pcm
+Do I have to live in Kaduna to be eligible?,eligibility,EL03,test,en
+Is living in Kaduna State a requirement?,eligibility,EL03,test,en
+I must dey stay for Kaduna before I go qualify?,eligibility,EL03,test,pcm
+Na must to live for Kaduna State?,eligibility,EL03,test,pcm
+Can students on academic probation apply?,eligibility,EL04,train,en
+Students wey dey on probation fit apply?,eligibility,EL04,train,pcm
+Am I eligible if I live in the school hostel but I am not from Kaduna?,eligibility,EL05,train,en
+I fit qualify if I dey stay for school hostel but I no be Kaduna person?,eligibility,EL05,train,pcm
+Can first-year students apply?,eligibility,EL06,train,en
+100-level students fit apply?,eligibility,EL06,train,pcm
+Does having a disciplinary case affect my eligibility?,eligibility,EL07,train,en
+Disciplinary case fit stop me from qualifying?,eligibility,EL07,train,pcm
+I received this grant earlier in the session. Can I apply again?,eligibility,EL08,train,en
+I don collect this grant before for this session. I fit apply again?,eligibility,EL08,train,pcm
+Do I need to finish course registration before applying?,eligibility,EL09,train,en
+I must don finish course registration before I apply?,eligibility,EL09,train,pcm
+Which result do they use to check my CGPA?,eligibility,EL10,val,en
+Which result dem dey use check my CGPA?,eligibility,EL10,val,pcm
+Is a matric number compulsory to apply?,eligibility,EL11,val,en
+Na must make I get matric number before I apply?,eligibility,EL11,val,pcm
+What happens if I lie about my eligibility on the form?,eligibility,EL12,val,en
+Wetin go happen if I lie for the form about my eligibility?,eligibility,EL12,val,pcm
+Which documents are compulsory for this bursary?,required_documents,DOC01,train,en
+What must be included in my application pack?,required_documents,DOC01,train,en
+Which documents na must for this bursary?,required_documents,DOC01,train,pcm
+Wetin I must put inside my application?,required_documents,DOC01,train,pcm
+Do I need to upload both sides of my student ID?,required_documents,DOC02,train,en
+Should the ID card be front and back?,required_documents,DOC02,train,en
+I must upload the two sides of my student ID?,required_documents,DOC02,train,pcm
+The ID card suppose be front and back?,required_documents,DOC02,train,pcm
+Is a bank account number part of the documents?,required_documents,DOC03,val,en
+Do I have to give my bank details?,required_documents,DOC03,val,en
+Dem need bank account number as part of the documents?,required_documents,DOC03,val,pcm
+I must give my bank details?,required_documents,DOC03,val,pcm
+Is a fee receipt required?,required_documents,DOC04,train,en
+Dem need fee receipt?,required_documents,DOC04,train,pcm
+Can I add a written statement about my hardship?,required_documents,DOC05,train,en
+I fit add letter wey explain my hardship?,required_documents,DOC05,train,pcm
+Do I need to attach my statement of result?,required_documents,DOC06,train,en
+I need to attach my statement of result?,required_documents,DOC06,train,pcm
+What happens if one of my documents is missing?,required_documents,DOC07,train,en
+Wetin go happen if one of my documents no complete?,required_documents,DOC07,train,pcm
+Should my file names include my matric number?,required_documents,DOC08,train,en
+I suppose put my matric number for the file names?,required_documents,DOC08,train,pcm
+Will a blurry upload be rejected?,required_documents,DOC09,train,en
+Dem go reject blurry upload?,required_documents,DOC09,train,pcm
+Is there a checklist of the papers to submit?,required_documents,DOC10,test,en
+Checklist dey for the papers wey I go submit?,required_documents,DOC10,test,pcm
+Are optional documents a replacement for the compulsory ones?,required_documents,DOC11,test,en
+Optional documents fit replace the ones wey be must?,required_documents,DOC11,test,pcm
+Do I need a recommendation letter?,required_documents,DOC12,test,en
+I need recommendation letter?,required_documents,DOC12,test,pcm
+How much is the tuition fee for 300-level Computer Science?,fees,FEE01,train,en
+What does a 300-level CS student pay as school fees?,fees,FEE01,train,en
+How much 300-level Computer Science student dey pay for school fees?,fees,FEE01,train,pcm
+Wetin 300-level CS student suppose pay as fees?,fees,FEE01,train,pcm
+What is the fee for Mechanical Engineering in 100 level?,fees,FEE02,train,en
+How much do first-year Mechanical Engineering students pay?,fees,FEE02,train,en
+How much 100-level Mechanical Engineering student go pay?,fees,FEE02,train,pcm
+Wetin be the school fees for first-year Mechanical Engineering?,fees,FEE02,train,pcm
+What is the late fee if I pay after the deadline?,fees,FEE03,test,en
+How much extra do I pay for late fee payment?,fees,FEE03,test,en
+How much be late fee if I pay after deadline?,fees,FEE03,test,pcm
+How much extra I go pay if I pay my fees late?,fees,FEE03,test,pcm
+Is the fee the same for every programme?,fees,FEE04,train,en
+The school fees na the same for every programme?,fees,FEE04,train,pcm
+What is the value of the bursary award?,fees,FEE05,train,en
+Wetin be the value of the bursary award?,fees,FEE05,train,pcm
+How much does a 200-level Mass Communication student pay?,fees,FEE06,train,en
+How much 200-level Mass Communication student dey pay?,fees,FEE06,train,pcm
+What is the fee for 300-level Accounting?,fees,FEE07,train,en
+Wetin be the fee for 300-level Accounting?,fees,FEE07,train,pcm
+Which session do these fees cover?,fees,FEE08,train,en
+Which session these fees cover?,fees,FEE08,train,pcm
+Where can I see the full list of fees?,fees,FEE09,train,en
+Where I fit see the full list of fees?,fees,FEE09,train,pcm
+How much does a 200-level Mechanical Engineering student owe?,fees,FEE10,val,en
+How much 200-level Mechanical Engineering student suppose pay?,fees,FEE10,val,pcm
+What is the cheapest programme to study?,fees,FEE11,val,en
+Which programme be the cheapest to study?,fees,FEE11,val,pcm
+Do 100-level Mass Communication students pay more than 300-level?,fees,FEE12,val,en
+100-level Mass Communication students dey pay pass 300-level?,fees,FEE12,val,pcm
