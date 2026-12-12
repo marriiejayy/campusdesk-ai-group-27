@@ -1,0 +1,21 @@
+{
+  "note": "DEVELOPMENT set for tuning retrieval. These are NOT the frozen acceptance prompts. recall@3 here guides changes to the retriever; the frozen 24 prompts are run once at the end.",
+  "questions": [
+    {"id": "D1", "language": "en", "question": "What is the closing date for the bursary application?", "intent_hint": "deadlines",
+     "required_passages": ["NOT-B-2025#\u00a72.2"], "acceptable_extra": ["NOT-A-2025#\u00a72.2", "NOT-B-2025#\u00a72.3"]},
+    {"id": "D2", "language": "pcm", "question": "Which bank details dem need for the application?", "intent_hint": "required_documents",
+     "required_passages": ["NOT-D-2025#\u00a71.1"], "acceptable_extra": ["NOT-A-2025#\u00a73.3"]},
+    {"id": "D3", "language": "en", "question": "How much does a 100-level Mass Communication student pay?", "intent_hint": "fees",
+     "required_passages": ["FEE-CSV-2025#rowMC_100"], "acceptable_extra": []},
+    {"id": "D4", "language": "en", "question": "Is Room 12 still the place for collecting slips?", "intent_hint": "deadlines",
+     "required_passages": ["NOT-I-2025#\u00a71.2"], "acceptable_extra": ["NOT-F-2025#\u00a73.1", "NOT-I-2025#\u00a71.1"]},
+    {"id": "D5", "language": "en", "question": "Do students on probation qualify, and what CGPA is needed?", "intent_hint": "eligibility",
+     "required_passages": ["NOT-C-2025#\u00a74.1", "NOT-C-2025#\u00a72.1"], "acceptable_extra": ["NOT-C-2025#\u00a72.3"]},
+    {"id": "D6", "language": "en", "question": "Is the 14 June deadline still valid?", "intent_hint": "deadlines",
+     "required_passages": ["NOT-B-2025#\u00a72.3"], "acceptable_extra": ["NOT-B-2025#\u00a72.2", "NOT-A-2025#\u00a72.2", "NOT-B-2025#\u00a72.1"]},
+    {"id": "D7", "language": "pcm", "question": "How much be the grant, and na instalment dem dey pay am?", "intent_hint": "fees",
+     "required_passages": ["NOT-F-2025#\u00a72.4", "NOT-F-2025#\u00a72.2"], "acceptable_extra": ["NOT-A-2025#\u00a71.2", "NOT-G-2025#\u00a73.1"]},
+    {"id": "D8", "language": "pcm", "question": "Wetin dem go do if person give fake information for the form?", "intent_hint": "eligibility",
+     "required_passages": ["NOT-C-2025#\u00a75.2"], "acceptable_extra": []}
+  ]
+}

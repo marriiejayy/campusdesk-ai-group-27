@@ -3,3 +3,5 @@ __pycache__/
 *.ipynb_checkpoints/
 .DS_Store
 eval_private/
+models/encoder/
+eval/outputs*.json
